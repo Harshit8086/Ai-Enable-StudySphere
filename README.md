@@ -60,6 +60,3 @@ StudySphere is a comprehensive, AI-driven education platform designed to enhance
 1. Navigate to the `frontend` directory.
 2. Install dependencies: `npm install`
 3. Run the development server: `npm run dev`
-
-## 🛡️ License
-This project is licensed under the MIT License - see the LICENSE file for details.
